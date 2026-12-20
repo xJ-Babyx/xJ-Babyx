@@ -1,13 +1,9 @@
-### Hi, I'm Jack 👋
+### Hi, I’m Jack 👋
 
-Blue Team Engineer and Instructor in Doha. I build detections, triage
-pipelines and the labs I teach from.
+I’m a blue team engineer and instructor in Doha. I build detections, work on alert triage and put together the labs I teach from.
 
-**Featured project:** [LLM Alert Triage Lab](https://github.com/xJ-Babyx/llm-alert-triage-lab)
+My current project is the [LLM Alert Triage Lab](https://github.com/xJ-Babyx/llm-alert-triage-lab). I tested triage on 268 Sigma alerts from public OTRF recordings. The queue went from 81 false positives to 19 and kept all 187 malicious alerts. You can [look through the alerts and verdicts here](https://xj-babyx.github.io/llm-alert-triage-lab/).
 
-**Working with:** Elastic · Sigma · Sysmon · Windows event logs · Python ·
-Docker · MITRE ATT&CK · LLM APIs
+I work with Elastic, Sigma, Sysmon, Windows event logs, Python, Docker, MITRE ATT&CK and LLM APIs. I’m particularly interested in writing better detections and cutting down the noise analysts have to work through.
 
-**Interested in:** detection engineering, SOC automation, alert quality
-
-📫 [LinkedIn](https://www.linkedin.com/in/jkyzer)
+[LinkedIn](https://www.linkedin.com/in/jkyzer)
