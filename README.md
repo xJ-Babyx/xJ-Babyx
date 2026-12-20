@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Jack 👋
 
-<!--
-**xJ-Babyx/xJ-Babyx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Blue Team Engineer and Instructor in Doha. I build detections, triage
+pipelines and the labs I teach from.
 
-Here are some ideas to get you started:
+**Featured project:** [LLM Alert Triage Lab](https://github.com/xJ-Babyx/llm-alert-triage-lab)
+LLM triage of Sigma alerts on Sysmon telemetry: 76.5% fewer false positives
+with 100% of attacks kept, measured on public OTRF attack data.
+[Explore the results](https://xj-babyx.github.io/llm-alert-triage-lab/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** Elastic · Sigma · Sysmon · Windows event logs · Python ·
+Docker · MITRE ATT&CK · LLM APIs
+
+**Interested in:** detection engineering, SOC automation, alert quality
+
+📫 [LinkedIn](https://www.linkedin.com/in/jkyzer)
